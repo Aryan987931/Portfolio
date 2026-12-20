@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+<meta name="description" content="Personal portfolio: achievements, experience, education, projects and contact details.">
+<meta name="theme-color" content="#0e1424">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg3d" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="brand" href="#top" id="navName">Portfolio</a>
+  <nav>
+    <a href="#achievements">Achievements</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="hello">Hello, I’m</p>
+    <h1 id="heroName">Your name</h1>
+    <p class="lead" id="heroHeadline">Add your headline in the Dashboard section.</p>
+    <a class="btn" href="#dashboard">Edit my details</a>
+    <a class="btn ghost" href="#achievements">See my work</a>
+  </section>
+
+  <section id="achievements" data-key="achievements"></section>
+  <section id="experience" data-key="experience"></section>
+  <section id="education" data-key="education"></section>
+
+  <section id="dashboard">
+    <div class="head">
+      <div><h2>Dashboard</h2><p class="sub">Your details, contact info and what you’re looking for.</p></div>
+      <button class="btn" id="editProfile">Update details</button>
+    </div>
+    <div class="profile" id="profileBox"></div>
+  </section>
+
+  <section id="projects" data-key="projects"></section>
+</main>
+
+<footer>Built with HTML, CSS and JavaScript. Your data is saved in this browser.</footer>
+
+<dialog id="dlg">
+  <form id="frm" method="dialog">
+    <h3 id="dlgTitle"></h3>
+    <div id="dlgFields"></div>
+    <div class="row">
+      <button type="button" class="btn ghost" id="dlgCancel">Cancel</button>
+      <button type="submit" class="btn">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
